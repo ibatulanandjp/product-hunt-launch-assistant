@@ -273,6 +273,15 @@ This project demonstrates advanced AI agent architecture using cutting-edge AWS 
 | **Language** | Python 3.10+ | Core development language |
 | **Deployment** | Local/Container | Flexible deployment options |
 
+## Hackthon
+
+This project was built as part of the AWS AI Agent hackathon held at AWS Startup Loft, Tokyo.
+
+Here's a picture from that day :)
+
+![Hackathon Picture](docs/assets/aws-ai-agent-hackathon.jpg)
+
+
 ## 🤝 Contributing
 
 Please see our [Contributing Guidelines](CONTRIBUTING.md) for details.
